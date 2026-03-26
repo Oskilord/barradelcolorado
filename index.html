@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Asociación Ecoturística Barra del Colorado Sur - Descubre el ecoturismo sostenible en el Caribe Norte de Costa Rica">
+    <title>Barra del Colorado Sur | Ecoturismo Costa Rica</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <!-- Favicon - Replace with actual favicon -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+</head>
+<body>
+    <!-- ================================ -->
+    <!-- NAVIGATION -->
+    <!-- ================================ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <!-- LOGO -->
+            <a href="#inicio" class="nav-logo">
+                <img src="images/logo.png" alt="Barra del Colorado Sur Logo" class="logo-img">
+                <span class="logo-text">Barra del Colorado</span>
+            </a>
+            
+            <div class="nav-menu" id="nav-menu">
+                <a href="#inicio" class="nav-link" data-es="Inicio" data-en="Home">Inicio</a>
+                <a href="#sobre-nosotros" class="nav-link" data-es="Nosotros" data-en="About">Nosotros</a>
+                <a href="#servicios" class="nav-link" data-es="Servicios" data-en="Services">Servicios</a>
+                <a href="#conservacion" class="nav-link" data-es="Conservación" data-en="Conservation">Conservación</a>
+                <a href="#destino" class="nav-link" data-es="El Destino" data-en="Destination">El Destino</a>
+                <a href="#visitar" class="nav-link" data-es="Visitar" data-en="Visit">Visitar</a>
+                <a href="#donaciones" class="nav-link" data-es="Donar" data-en="Donate">Donar</a>
+                <a href="#contacto" class="nav-link" data-es="Contacto" data-en="Contact">Contacto</a>
+            </div>
+            
+            <div class="nav-actions">
+                <!-- Language Toggle -->
+                <div class="lang-toggle">
+                    <button class="lang-btn active" data-lang="es">ES</button>
+                    <span class="lang-divider">|</span>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+                
+                <!-- Mobile Menu Toggle -->
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+                    <span class="hamburger"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ================================ -->
+    <!-- HERO SECTION -->
+    <!-- ================================ -->
+    <section class="hero" id="inicio">
+        <div class="hero-bg" style="background-image: url('images/Barra_del_Colorado_Waterway.jpg');"></div>
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-content">
+            <!-- LOGO in Hero -->
+            <img src="images/logo.png" alt="Asociación Ecoturística Barra del Colorado Sur" class="hero-logo animate-fade-in">
+            
+            <h1 class="hero-title animate-fade-in-up" data-es="Naturaleza intacta, comunidad unida" data-en="Untouched nature, united community">
+                Naturaleza intacta, comunidad unida
+            </h1>
+            
+            <p class="hero-subtitle animate-fade-in-up delay-1" data-es="Descubre Barra del Colorado, un tesoro oculto del Caribe Norte de Costa Rica" data-en="Discover Barra del Colorado, a hidden treasure of Costa Rica's Northern Caribbean">
+                Descubre Barra del Colorado, un tesoro oculto del Caribe Norte de Costa Rica
+            </p>
+            
+            <div class="hero-cta animate-fade-in-up delay-2">
+                <a href="#servicios" class="btn btn-primary" data-es="Explorar servicios" data-en="Explore services">Explorar servicios</a>
+                <a href="#sobre-nosotros" class="btn btn-secondary" data-es="Conocer más" data-en="Learn more">Conocer más</a>
+            </div>
+        </div>
+        
+        <!-- Organic wave divider -->
+        <div class="wave-divider">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,60 C360,120 720,0 1080,60 C1260,90 1380,90 1440,60 L1440,120 L0,120 Z" fill="var(--bg-light)"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- ================================ -->
+    <!-- ABOUT US / SOBRE NOSOTROS -->
+    <!-- ================================ -->
+    <section class="section section-light" id="sobre-nosotros">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label animate-on-scroll" data-es="Nuestra historia" data-en="Our story">Nuestra historia</span>
+                <h2 class="section-title animate-on-scroll" data-es="Sobre Nosotros" data-en="About Us">Sobre Nosotros</h2>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-content animate-on-scroll">
+                    <p class="about-intro" data-es="La Asociación Ecoturística Barra del Colorado Sur nace del compromiso de nuestra comunidad con la conservación y el desarrollo sostenible. Trabajamos para proteger los ecosistemas únicos de nuestra región mientras creamos oportunidades económicas para las familias locales." data-en="The Barra del Colorado Sur Ecotourism Association was born from our community's commitment to conservation and sustainable development. We work to protect our region's unique ecosystems while creating economic opportunities for local families.">
+                        La Asociación Ecoturística Barra del Colorado Sur nace del compromiso de nuestra comunidad con la conservación y el desarrollo sostenible. Trabajamos para proteger los ecosistemas únicos de nuestra región mientras creamos oportunidades económicas para las familias locales.
+                    </p>
+                    
+                    <div class="mission-vision">
+                        <div class="mv-card">
+                            <div class="mv-icon">
+                                <i class="fas fa-compass"></i>
+                            </div>
+                            <h3 data-es="Misión" data-en="Mission">Misión</h3>
+                            <p data-es="Posicionar a Barra del Colorado como un destino turístico sostenible, promoviendo la conservación de nuestros ecosistemas y el bienestar de la comunidad mediante actividades de turismo responsable y educación ambiental." data-en="Position Barra del Colorado as a sustainable tourism destination, promoting the conservation of our ecosystems and community well-being through responsible tourism activities and environmental education.">
+                                Posicionar a Barra del Colorado como un destino turístico sostenible, promoviendo la conservación de nuestros ecosistemas y el bienestar de la comunidad mediante actividades de turismo responsable y educación ambiental.
+                            </p>
+                        </div>
+                        
+                        <div class="mv-card">
+                            <div class="mv-icon">
+                                <i class="fas fa-eye"></i>
+                            </div>
+                            <h3 data-es="Visión" data-en="Vision">Visión</h3>
+                            <p data-es="Ser un referente en ecoturismo comunitario en Costa Rica, donde la naturaleza y las personas coexisten en armonía, inspirando a visitantes y comunidades a valorar y proteger nuestro patrimonio natural." data-en="To be a reference in community ecotourism in Costa Rica, where nature and people coexist in harmony, inspiring visitors and communities to value and protect our natural heritage.">
+                                Ser un referente en ecoturismo comunitario en Costa Rica, donde la naturaleza y las personas coexisten en armonía, inspirando a visitantes y comunidades a valorar y proteger nuestro patrimonio natural.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-image animate-on-scroll">
+                    <div class="image-frame">
+                        <img src="images/barra-del-colorado-1.jpg" alt="Comunidad de Barra del Colorado" loading="lazy">
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Values -->
+            <div class="values-section animate-on-scroll">
+                <h3 class="values-title" data-es="Nuestros Valores" data-en="Our Values">Nuestros Valores</h3>
+                <div class="values-grid">
+                    <div class="value-item">
+                        <div class="value-icon"><i class="fas fa-heart"></i></div>
+                        <span data-es="Respeto" data-en="Respect">Respeto</span>
+                    </div>
+                    <div class="value-item">
+                        <div class="value-icon"><i class="fas fa-hands-helping"></i></div>
+                        <span data-es="Solidaridad" data-en="Solidarity">Solidaridad</span>
+                    </div>
+                    <div class="value-item">
+                        <div class="value-icon"><i class="fas fa-handshake"></i></div>
+                        <span data-es="Compromiso" data-en="Commitment">Compromiso</span>
+                    </div>
+                    <div class="value-item">
+                        <div class="value-icon"><i class="fas fa-leaf"></i></div>
+                        <span data-es="Sostenibilidad" data-en="Sustainability">Sostenibilidad</span>
+                    </div>
+                    <div class="value-item">
+                        <div class="value-icon"><i class="fas fa-users"></i></div>
+                        <span data-es="Inclusión" data-en="Inclusion">Inclusión</span>
+                    </div>
+                    <div class="value-item">
+                        <div class="value-icon"><i class="fas fa-balance-scale"></i></div>
+                        <span data-es="Transparencia" data-en="Transparency">Transparencia</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================ -->
+    <!-- SERVICES / SERVICIOS -->
+    <!-- ================================ -->
+    <section class="section section-gradient" id="servicios">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label animate-on-scroll" data-es="Experiencias únicas" data-en="Unique experiences">Experiencias únicas</span>
+                <h2 class="section-title animate-on-scroll" data-es="Servicios Turísticos" data-en="Tourist Services">Servicios Turísticos</h2>
+                <p class="section-description animate-on-scroll" data-es="Descubre las actividades que hacen de Barra del Colorado un destino inolvidable" data-en="Discover the activities that make Barra del Colorado an unforgettable destination">
+                    Descubre las actividades que hacen de Barra del Colorado un destino inolvidable
+                </p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Service Card 1 - Boat Tours -->
+                <div class="service-card animate-on-scroll">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=600&h=400&fit=crop" alt="Paseos en bote" loading="lazy">
+                        <div class="service-overlay">
+                            <i class="fas fa-ship"></i>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3 data-es="Paseos en Bote y Kayak" data-en="Boat & Kayak Tours">Paseos en Bote y Kayak</h3>
+                        <p data-es="Navega por los canales y ríos descubriendo la belleza natural de nuestros humedales desde el agua." data-en="Navigate through channels and rivers discovering the natural beauty of our wetlands from the water.">
+                            Navega por los canales y ríos descubriendo la belleza natural de nuestros humedales desde el agua.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Service Card 2 - Wildlife Watching -->
+                <div class="service-card animate-on-scroll">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1606567595334-d39972c85dfd?w=600&h=400&fit=crop" alt="Avistamiento de fauna" loading="lazy">
+                        <div class="service-overlay">
+                            <i class="fas fa-binoculars"></i>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3 data-es="Avistamiento de Fauna" data-en="Wildlife Watching">Avistamiento de Fauna</h3>
+                        <p data-es="Observa aves exóticas, manatíes, anfibios y una increíble diversidad de vida silvestre en su hábitat natural." data-en="Watch exotic birds, manatees, amphibians and an incredible diversity of wildlife in their natural habitat.">
+                            Observa aves exóticas, manatíes, anfibios y una increíble diversidad de vida silvestre en su hábitat natural.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Service Card 3 - Tarpon Fishing -->
+                <div class="service-card animate-on-scroll">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1504472478235-9bc48ba4d60f?w=600&h=400&fit=crop" alt="Pesca deportiva" loading="lazy">
+                        <div class="service-overlay">
+                            <i class="fas fa-fish"></i>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3 data-es="Pesca Deportiva de Sábalo" data-en="Tarpon Sport Fishing">Pesca Deportiva de Sábalo</h3>
+                        <p data-es="Vive la emoción de la pesca del sábalo gigante, una de las mejores experiencias de pesca del Caribe." data-en="Experience the thrill of giant tarpon fishing, one of the best fishing experiences in the Caribbean.">
+                            Vive la emoción de la pesca del sábalo gigante, una de las mejores experiencias de pesca del Caribe.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Service Card 4 - Guided Hikes -->
+                <div class="service-card animate-on-scroll">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1501555088652-021faa106b9b?w=600&h=400&fit=crop" alt="Caminatas guiadas" loading="lazy">
+                        <div class="service-overlay">
+                            <i class="fas fa-hiking"></i>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3 data-es="Caminatas Guiadas" data-en="Guided Hikes">Caminatas Guiadas</h3>
+                        <p data-es="Explora senderos con guías locales expertos que te revelarán los secretos de nuestros ecosistemas." data-en="Explore trails with expert local guides who will reveal the secrets of our ecosystems.">
+                            Explora senderos con guías locales expertos que te revelarán los secretos de nuestros ecosistemas.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Service Card 5 - Camping -->
+                <div class="service-card animate-on-scroll">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=600&h=400&fit=crop" alt="Camping" loading="lazy">
+                        <div class="service-overlay">
+                            <i class="fas fa-campground"></i>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3 data-es="Camping" data-en="Camping">Camping</h3>
+                        <p data-es="Acampa bajo las estrellas y despierta con los sonidos de la naturaleza tropical." data-en="Camp under the stars and wake up to the sounds of tropical nature.">
+                            Acampa bajo las estrellas y despierta con los sonidos de la naturaleza tropical.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Service Card 6 - Local Lodging -->
+                <div class="service-card animate-on-scroll">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1587061949409-02df41d5e562?w=600&h=400&fit=crop" alt="Alojamiento local" loading="lazy">
+                        <div class="service-overlay">
+                            <i class="fas fa-home"></i>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3 data-es="Alojamiento Local" data-en="Local Lodging">Alojamiento Local</h3>
+                        <p data-es="Hospédate con familias locales y vive una experiencia auténtica de la cultura caribeña." data-en="Stay with local families and live an authentic Caribbean cultural experience.">
+                            Hospédate con familias locales y vive una experiencia auténtica de la cultura caribeña.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Wave divider -->
+        <div class="wave-divider wave-bottom">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,40 C240,100 480,0 720,50 C960,100 1200,20 1440,60 L1440,120 L0,120 Z" fill="var(--bg-light)"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- ================================ -->
+    <!-- CONSERVATION / CONSERVACIÓN -->
+    <!-- ================================ -->
+    <section class="section section-light" id="conservacion">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label animate-on-scroll" data-es="Protegiendo nuestro hogar" data-en="Protecting our home">Protegiendo nuestro hogar</span>
+                <h2 class="section-title animate-on-scroll" data-es="Conservación y Coexistencia" data-en="Conservation and Coexistence">Conservación y Coexistencia</h2>
+            </div>
+            
+            <!-- Video Section -->
+            <div class="video-container animate-on-scroll">
+                <!-- REPLACE with actual YouTube video ID -->
+                <div class="video-wrapper">
+                    <iframe 
+                        src="https://www.youtube.com/embed/VIDEO_ID_HERE" 
+                        title="Video Barra del Colorado" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <p class="video-caption" data-es="Conoce nuestros esfuerzos de conservación y cómo la comunidad trabaja unida para proteger este paraíso natural." data-en="Learn about our conservation efforts and how the community works together to protect this natural paradise.">
+                    Conoce nuestros esfuerzos de conservación y cómo la comunidad trabaja unida para proteger este paraíso natural.
+                </p>
+            </div>
+            
+            <!-- Conservation Projects -->
+            <div class="conservation-intro animate-on-scroll">
+                <p data-es="Nuestros proyectos de conservación buscan mantener el equilibrio entre el desarrollo turístico y la protección de los ecosistemas que hacen único a Barra del Colorado." data-en="Our conservation projects seek to maintain the balance between tourism development and the protection of the ecosystems that make Barra del Colorado unique.">
+                    Nuestros proyectos de conservación buscan mantener el equilibrio entre el desarrollo turístico y la protección de los ecosistemas que hacen único a Barra del Colorado.
+                </p>
+            </div>
+            
+            <div class="conservation-grid">
+                <!-- Project Card 1 -->
+                <div class="conservation-card animate-on-scroll">
+                    <div class="conservation-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <h3 data-es="Restauración de Hábitat Ribereño" data-en="Riparian Habitat Restoration">Restauración de Hábitat Ribereño</h3>
+                    <p data-es="Recuperamos las zonas de vegetación a lo largo de ríos y canales, esenciales para la salud del ecosistema acuático y la protección contra la erosión." data-en="We restore vegetation zones along rivers and channels, essential for aquatic ecosystem health and erosion protection.">
+                        Recuperamos las zonas de vegetación a lo largo de ríos y canales, esenciales para la salud del ecosistema acuático y la protección contra la erosión.
+                    </p>
+                    <a href="#contacto" class="link-more" data-es="Leer más" data-en="Read more">Leer más →</a>
+                </div>
+                
+                <!-- Project Card 2 -->
+                <div class="conservation-card animate-on-scroll">
+                    <div class="conservation-icon">
+                        <i class="fas fa-paw"></i>
+                    </div>
+                    <h3 data-es="Monitoreo Participativo de Fauna" data-en="Participatory Wildlife Monitoring">Monitoreo Participativo de Fauna</h3>
+                    <p data-es="Involucramos a la comunidad y visitantes en el seguimiento de poblaciones de especies clave como manatíes, aves y anfibios." data-en="We involve the community and visitors in tracking populations of key species such as manatees, birds and amphibians.">
+                        Involucramos a la comunidad y visitantes en el seguimiento de poblaciones de especies clave como manatíes, aves y anfibios.
+                    </p>
+                    <a href="#contacto" class="link-more" data-es="Leer más" data-en="Read more">Leer más →</a>
+                </div>
+                
+                <!-- Project Card 3 -->
+                <div class="conservation-card animate-on-scroll">
+                    <div class="conservation-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3 data-es="Educación Ambiental" data-en="Environmental Education">Educación Ambiental</h3>
+                    <p data-es="Desarrollamos programas educativos para escuelas y visitantes, creando conciencia sobre la importancia de conservar nuestros ecosistemas." data-en="We develop educational programs for schools and visitors, raising awareness about the importance of conserving our ecosystems.">
+                        Desarrollamos programas educativos para escuelas y visitantes, creando conciencia sobre la importancia de conservar nuestros ecosistemas.
+                    </p>
+                    <a href="#contacto" class="link-more" data-es="Leer más" data-en="Read more">Leer más →</a>
+                </div>
+                
+                <!-- Project Card 4 -->
+                <div class="conservation-card animate-on-scroll">
+                    <div class="conservation-icon">
+                        <i class="fas fa-microscope"></i>
+                    </div>
+                    <h3 data-es="Ciencia Ciudadana" data-en="Citizen Science">Ciencia Ciudadana</h3>
+                    <p data-es="Colaboramos con investigadores y universidades para recopilar datos valiosos que informan las decisiones de conservación." data-en="We collaborate with researchers and universities to collect valuable data that informs conservation decisions.">
+                        Colaboramos con investigadores y universidades para recopilar datos valiosos que informan las decisiones de conservación.
+                    </p>
+                    <a href="#contacto" class="link-more" data-es="Leer más" data-en="Read more">Leer más →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================ -->
+    <!-- DESTINATION / EL DESTINO -->
+    <!-- ================================ -->
+    <section class="section section-dark" id="destino">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label animate-on-scroll" data-es="Un refugio natural" data-en="A natural refuge">Un refugio natural</span>
+                <h2 class="section-title animate-on-scroll" data-es="El Destino" data-en="The Destination">El Destino</h2>
+            </div>
+            
+            <div class="destination-grid">
+                <div class="destination-image animate-on-scroll">
+                    <img src="images/barra-del-colorado-4.jpg" alt="Refugio Nacional de Vida Silvestre Barra del Colorado" loading="lazy">
+                </div>
+                
+                <div class="destination-content animate-on-scroll">
+                    <h3 data-es="Refugio Nacional de Vida Silvestre Barra del Colorado" data-en="Barra del Colorado National Wildlife Refuge">Refugio Nacional de Vida Silvestre Barra del Colorado</h3>
+                    
+                    <div class="destination-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">81,177</span>
+                            <span class="stat-label" data-es="hectáreas" data-en="hectares">hectáreas</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-es="Mixto" data-en="Mixed">Mixto</span>
+                            <span class="stat-label" data-es="refugio de vida silvestre" data-en="wildlife refuge">refugio de vida silvestre</span>
+                        </div>
+                    </div>
+                    
+                    <p data-es="El Refugio Nacional de Vida Silvestre Barra del Colorado es una de las áreas protegidas más importantes de Costa Rica. Este vasto territorio alberga una biodiversidad extraordinaria y ecosistemas únicos que conectan con la frontera de Nicaragua." data-en="The Barra del Colorado National Wildlife Refuge is one of Costa Rica's most important protected areas. This vast territory is home to extraordinary biodiversity and unique ecosystems that connect with the Nicaraguan border.">
+                        El Refugio Nacional de Vida Silvestre Barra del Colorado es una de las áreas protegidas más importantes de Costa Rica. Este vasto territorio alberga una biodiversidad extraordinaria y ecosistemas únicos que conectan con la frontera de Nicaragua.
+                    </p>
+                    
+                    <div class="ecosystems">
+                        <h4 data-es="Ecosistemas Clave" data-en="Key Ecosystems">Ecosistemas Clave</h4>
+                        <div class="ecosystem-tags">
+                            <span class="eco-tag"><i class="fas fa-water"></i> <span data-es="Ríos" data-en="Rivers">Ríos</span></span>
+                            <span class="eco-tag"><i class="fas fa-tint"></i> <span data-es="Lagunas" data-en="Lagoons">Lagunas</span></span>
+                            <span class="eco-tag"><i class="fas fa-leaf"></i> <span data-es="Humedales" data-en="Wetlands">Humedales</span></span>
+                            <span class="eco-tag"><i class="fas fa-tree"></i> <span data-es="Bosques Inundados" data-en="Flooded Forests">Bosques Inundados</span></span>
+                        </div>
+                    </div>
+                    
+                    <div class="climate-info">
+                        <h4 data-es="Clima" data-en="Climate">Clima</h4>
+                        <p><i class="fas fa-thermometer-half"></i> 25–30°C</p>
+                        <p><i class="fas fa-tint"></i> <span data-es="Alta humedad durante todo el año" data-en="High humidity year-round">Alta humedad durante todo el año</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================ -->
+    <!-- CERRO TORTUGUERO -->
+    <!-- ================================ -->
+    <section class="section section-feature" id="cerro-tortuguero">
+        <div class="container">
+            <div class="feature-grid">
+                <div class="feature-content animate-on-scroll">
+                    <span class="section-label" data-es="Punto destacado" data-en="Highlight">Punto destacado</span>
+                    <h2 class="feature-title" data-es="Cerro Tortuguero" data-en="Tortuguero Hill">Cerro Tortuguero</h2>
+                    
+                    <p class="feature-intro" data-es="El Cerro Tortuguero es la única elevación significativa en la planicie costera del Caribe Norte de Costa Rica, ofreciendo un paisaje único y vistas espectaculares." data-en="Cerro Tortuguero is the only significant elevation on the Northern Caribbean coastal plain of Costa Rica, offering a unique landscape and spectacular views.">
+                        El Cerro Tortuguero es la única elevación significativa en la planicie costera del Caribe Norte de Costa Rica, ofreciendo un paisaje único y vistas espectaculares.
+                    </p>
+                    
+                    <ul class="feature-list">
+                        <li data-es="Única elevación costera en la región" data-en="Only coastal elevation in the region">
+                            <i class="fas fa-mountain"></i>
+                            Única elevación costera en la región
+                        </li>
+                        <li data-es="Vistas panorámicas de 360° desde el mirador" data-en="360° panoramic views from the viewpoint">
+                            <i class="fas fa-binoculars"></i>
+                            Vistas panorámicas de 360° desde el mirador
+                        </li>
+                        <li data-es="Microhábitat único con especies endémicas" data-en="Unique microhabitat with endemic species">
+                            <i class="fas fa-frog"></i>
+                            Microhábitat único con especies endémicas
+                        </li>
+                        <li data-es="Comunidad de San Francisco al pie del cerro" data-en="San Francisco community at the foot of the hill">
+                            <i class="fas fa-home"></i>
+                            Comunidad de San Francisco al pie del cerro
+                        </li>
+                    </ul>
+                    
+                    <a href="#contacto" class="btn btn-primary" data-es="Planifica tu visita" data-en="Plan your visit">Planifica tu visita</a>
+                </div>
+                
+                <div class="feature-image animate-on-scroll">
+                    <img src="images/cerro_tortugero.jpg" alt="Cerro Tortuguero" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================ -->
+    <!-- FEATURED SPECIES / ESPECIES DESTACADAS -->
+    <!-- ================================ -->
+    <section class="section section-light" id="especies">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label animate-on-scroll" data-es="Biodiversidad" data-en="Biodiversity">Biodiversidad</span>
+                <h2 class="section-title animate-on-scroll" data-es="Especies Destacadas" data-en="Featured Species">Especies Destacadas</h2>
+                <p class="section-description animate-on-scroll" data-es="Algunas de las increíbles especies que podrás encontrar en nuestra región" data-en="Some of the incredible species you can find in our region">
+                    Algunas de las increíbles especies que podrás encontrar en nuestra región
+                </p>
+            </div>
+            
+            <div class="species-grid">
+                <!-- Species 1 - Howler Monkey -->
+                <div class="species-card animate-on-scroll">
+                    <div class="species-image">
+                        <img src="https://images.unsplash.com/photo-1540573133985-87b6da6d54a9?w=300&h=300&fit=crop" alt="Mono Congo" loading="lazy">
+                    </div>
+                    <div class="species-info">
+                        <h4 data-es="Mono Congo" data-en="Howler Monkey">Mono Congo</h4>
+                        <span class="species-latin">Alouatta palliata</span>
+                    </div>
+                </div>
+                
+                <!-- Species 2 - White-faced Capuchin -->
+                <div class="species-card animate-on-scroll">
+                    <div class="species-image">
+                        <img src="https://images.unsplash.com/photo-1516708274537-6f91e34ccab0?w=300&h=300&fit=crop" alt="Mono Cara Blanca" loading="lazy">
+                    </div>
+                    <div class="species-info">
+                        <h4 data-es="Mono Cara Blanca" data-en="White-faced Capuchin">Mono Cara Blanca</h4>
+                        <span class="species-latin">Cebus imitator</span>
+                    </div>
+                </div>
+                
+                <!-- Species 3 - Spider Monkey -->
+                <div class="species-card animate-on-scroll">
+                    <div class="species-image">
+                        <img src="https://images.unsplash.com/photo-1463852247062-1bbca38f7805?w=300&h=300&fit=crop" alt="Mono Araña" loading="lazy">
+                    </div>
+                    <div class="species-info">
+                        <h4 data-es="Mono Araña" data-en="Spider Monkey">Mono Araña</h4>
+                        <span class="species-latin">Ateles geoffroyi</span>
+                    </div>
+                </div>
+                
+                <!-- Species 4 - Great Green Macaw -->
+                <div class="species-card animate-on-scroll">
+                    <div class="species-image">
+                        <img src="https://images.unsplash.com/photo-1552728089-57bdde30beb3?w=300&h=300&fit=crop" alt="Lapa Verde" loading="lazy">
+                    </div>
+                    <div class="species-info">
+                        <h4 data-es="Lapa Verde" data-en="Great Green Macaw">Lapa Verde</h4>
+                        <span class="species-latin">Ara ambiguus</span>
+                    </div>
+                </div>
+                
+                <!-- Species 5 - Red Poison Dart Frog -->
+                <div class="species-card animate-on-scroll">
+                    <div class="species-image">
+                        <img src="https://images.unsplash.com/photo-1559253664-ca249d4608c6?w=300&h=300&fit=crop" alt="Rana Roja" loading="lazy">
+                    </div>
+                    <div class="species-info">
+                        <h4 data-es="Rana Roja" data-en="Red Poison Dart Frog">Rana Roja</h4>
+                        <span class="species-latin">Oophaga pumilio</span>
+                    </div>
+                </div>
+                
+                <!-- Species 6 - Toucan -->
+                <div class="species-card animate-on-scroll">
+                    <div class="species-image">
+                        <img src="https://images.unsplash.com/photo-1591608971362-f08b2a75731a?w=300&h=300&fit=crop" alt="Tucán" loading="lazy">
+                    </div>
+                    <div class="species-info">
+                        <h4 data-es="Tucán" data-en="Toucan">Tucán</h4>
+                        <span class="species-latin">Ramphastos sulfuratus</span>
+                    </div>
+                </div>
+                
+                <!-- Species 7 - Manatee -->
+                <div class="species-card animate-on-scroll">
+                    <div class="species-image">
+                        <img src="https://images.unsplash.com/photo-1570481662006-a3a1374699e8?w=300&h=300&fit=crop" alt="Manatí" loading="lazy">
+                    </div>
+                    <div class="species-info">
+                        <h4 data-es="Manatí" data-en="Manatee">Manatí</h4>
+                        <span class="species-latin">Trichechus manatus</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================ -->
+    <!-- VISIT INFORMATION / INFORMACIÓN DE VISITA -->
+    <!-- ================================ -->
+    <section class="section section-gradient" id="visitar">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label animate-on-scroll" data-es="Planifica tu aventura" data-en="Plan your adventure">Planifica tu aventura</span>
+                <h2 class="section-title animate-on-scroll" data-es="Información para Visitantes" data-en="Visitor Information">Información para Visitantes</h2>
+            </div>
+            
+            <div class="visit-grid">
+                <!-- Schedule -->
+                <div class="visit-card animate-on-scroll">
+                    <div class="visit-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 data-es="Horario" data-en="Schedule">Horario</h3>
+                    <div class="visit-details">
+                        <p><strong>8:00 AM – 4:00 PM</strong></p>
+                        <p data-es="Máximo 330 personas por día" data-en="Maximum 330 people per day">Máximo 330 personas por día</p>
+                    </div>
+                </div>
+                
+                <!-- Requirements -->
+                <div class="visit-card animate-on-scroll">
+                    <div class="visit-icon">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <h3 data-es="Requisitos" data-en="Requirements">Requisitos</h3>
+                    <div class="visit-details">
+                        <ul>
+                            <li data-es="Reserva previa obligatoria" data-en="Prior reservation required">Reserva previa obligatoria</li>
+                            <li data-es="Guía certificado obligatorio" data-en="Certified guide required">Guía certificado obligatorio</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Fees -->
+                <div class="visit-card animate-on-scroll">
+                    <div class="visit-icon">
+                        <i class="fas fa-ticket-alt"></i>
+                    </div>
+                    <h3 data-es="Tarifas" data-en="Fees">Tarifas</h3>
+                    <div class="visit-details">
+                        <div class="fee-item">
+                            <span data-es="Nacionales:" data-en="Nationals:">Nacionales:</span>
+                            <strong>₡565</strong>
+                        </div>
+                        <div class="fee-item">
+                            <span data-es="Extranjeros:" data-en="Foreigners:">Extranjeros:</span>
+                            <strong>$2.26</strong>
+                        </div>
+                        <div class="fee-item fee-extra">
+                            <span data-es="Manejo sostenible:" data-en="Sustainable management:">Manejo sostenible:</span>
+                            <strong>+$5</strong>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Services -->
+                <div class="visit-card animate-on-scroll">
+                    <div class="visit-icon">
+                        <i class="fas fa-concierge-bell"></i>
+                    </div>
+                    <h3 data-es="Servicios Disponibles" data-en="Available Services">Servicios Disponibles</h3>
+                    <div class="visit-details">
+                        <ul class="services-list">
+                            <li><i class="fas fa-anchor"></i> <span data-es="Atracadero" data-en="Dock">Atracadero</span></li>
+                            <li><i class="fas fa-road"></i> <span data-es="Sendero elevado" data-en="Elevated trail">Sendero elevado</span></li>
+                            <li><i class="fas fa-eye"></i> <span data-es="Mirador" data-en="Viewpoint">Mirador</span></li>
+                            <li><i class="fas fa-bench"></i> <span data-es="Áreas de descanso" data-en="Rest areas">Áreas de descanso</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================ -->
+    <!-- RULES & RECOMMENDATIONS / REGULACIONES -->
+    <!-- ================================ -->
+    <section class="section section-light" id="regulaciones">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label animate-on-scroll" data-es="Para tu seguridad" data-en="For your safety">Para tu seguridad</span>
+                <h2 class="section-title animate-on-scroll" data-es="Regulaciones y Recomendaciones" data-en="Rules & Recommendations">Regulaciones y Recomendaciones</h2>
+            </div>
+            
+            <div class="rules-grid">
+                <!-- Regulations -->
+                <div class="rules-column animate-on-scroll">
+                    <div class="rules-header rules-header-red">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <h3 data-es="Regulaciones" data-en="Rules">Regulaciones</h3>
+                    </div>
+                    <ul class="rules-list">
+                        <li>
+                            <i class="fas fa-times-circle"></i>
+                            <span data-es="No arrojar basura" data-en="No littering">No arrojar basura</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-times-circle"></i>
+                            <span data-es="No salir del sendero demarcado" data-en="Stay on marked trails">No salir del sendero demarcado</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-times-circle"></i>
+                            <span data-es="No mascotas permitidas" data-en="No pets allowed">No mascotas permitidas</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-times-circle"></i>
+                            <span data-es="No consumir alcohol" data-en="No alcohol consumption">No consumir alcohol</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-times-circle"></i>
+                            <span data-es="Mantener silencio (no ruido excesivo)" data-en="Keep quiet (no excessive noise)">Mantener silencio (no ruido excesivo)</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Recommendations -->
+                <div class="rules-column animate-on-scroll">
+                    <div class="rules-header rules-header-green">
+                        <i class="fas fa-lightbulb"></i>
+                        <h3 data-es="Recomendaciones" data-en="Recommendations">Recomendaciones</h3>
+                    </div>
+                    <ul class="rules-list recommendations">
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span data-es="Llevar suficiente agua" data-en="Bring enough water">Llevar suficiente agua</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span data-es="Usar bloqueador solar biodegradable" data-en="Use biodegradable sunscreen">Usar bloqueador solar biodegradable</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span data-es="Aplicar repelente de insectos" data-en="Apply insect repellent">Aplicar repelente de insectos</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span data-es="No nadar en áreas no autorizadas" data-en="Do not swim in unauthorized areas">No nadar en áreas no autorizadas</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span data-es="Vestir ropa cómoda y calzado cerrado" data-en="Wear comfortable clothes and closed shoes">Vestir ropa cómoda y calzado cerrado</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================ -->
+    <!-- DONATIONS / DONACIONES -->
+    <!-- ================================ -->
+    <section class="section section-dark" id="donaciones">
+        <div class="container">
+            <div class="donation-content">
+                <div class="donation-text animate-on-scroll">
+                    <span class="section-label" data-es="Apoya nuestra misión" data-en="Support our mission">Apoya nuestra misión</span>
+                    <h2 class="section-title" data-es="Haz una Donación" data-en="Make a Donation">Haz una Donación</h2>
+                    <p data-es="Tu contribución nos ayuda a continuar protegiendo los ecosistemas de Barra del Colorado, desarrollar programas de educación ambiental y crear oportunidades para nuestra comunidad. Cada donación, sin importar su tamaño, marca la diferencia." data-en="Your contribution helps us continue protecting Barra del Colorado's ecosystems, developing environmental education programs, and creating opportunities for our community. Every donation, regardless of size, makes a difference.">
+                        Tu contribución nos ayuda a continuar protegiendo los ecosistemas de Barra del Colorado, desarrollar programas de educación ambiental y crear oportunidades para nuestra comunidad. Cada donación, sin importar su tamaño, marca la diferencia.
+                    </p>
+                    
+                    <div class="donation-methods">
+                        <!-- PayPal - REPLACE with actual PayPal donation link -->
+                        <a href="#" class="donation-btn paypal" target="_blank" rel="noopener">
+                            <i class="fab fa-paypal"></i>
+                            <span>PayPal</span>
+                        </a>
+                        
+                        <!-- SINPE Móvil - REPLACE with actual number -->
+                        <div class="donation-info">
+                            <h4>SINPE Móvil</h4>
+                            <p class="donation-number">8XXX-XXXX</p>
+                            <span class="donation-name">Asociación Ecoturística BCS</span>
+                        </div>
+                        
+                        <!-- Bank Transfer - REPLACE with actual account info -->
+                        <div class="donation-info">
+                            <h4 data-es="Transferencia Bancaria" data-en="Bank Transfer">Transferencia Bancaria</h4>
+                            <p class="donation-detail" data-es="Cuenta IBAN:" data-en="IBAN Account:">Cuenta IBAN:</p>
+                            <p class="donation-number">CR00 0000 0000 0000 0000 00</p>
+                            <span class="donation-name">Banco Nacional de Costa Rica</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="donation-image animate-on-scroll">
+                    <img src="images/Barra_del_Colorado_Waterway.jpg" alt="Conservación en Barra del Colorado" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================ -->
+    <!-- CONTACT / CONTACTO -->
+    <!-- ================================ -->
+    <section class="section section-light" id="contacto">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label animate-on-scroll" data-es="Conecta con nosotros" data-en="Connect with us">Conecta con nosotros</span>
+                <h2 class="section-title animate-on-scroll" data-es="Contacto" data-en="Contact">Contacto</h2>
+            </div>
+            
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper animate-on-scroll">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="name" data-es="Nombre" data-en="Name">Nombre</label>
+                            <input type="text" id="name" name="name" required placeholder=" ">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email" data-es="Correo electrónico" data-en="Email">Correo electrónico</label>
+                            <input type="email" id="email" name="email" required placeholder=" ">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message" data-es="Mensaje" data-en="Message">Mensaje</label>
+                            <textarea id="message" name="message" rows="5" required placeholder=" "></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <span data-es="Enviar mensaje" data-en="Send message">Enviar mensaje</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="contact-info animate-on-scroll">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4 data-es="Teléfono" data-en="Phone">Teléfono</h4>
+                            <!-- REPLACE with actual phone number -->
+                            <a href="tel:+50688888888">+506 8888-8888</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4 data-es="Correo" data-en="Email">Correo</h4>
+                            <!-- REPLACE with actual email -->
+                            <a href="mailto:info@barradelcolorado.org">info@barradelcolorado.org</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4 data-es="Ubicación" data-en="Location">Ubicación</h4>
+                            <p>Barra del Colorado Sur, Pococí, Limón, Costa Rica</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Instagram</h4>
+                            <a href="https://www.instagram.com/barradelcolorado/" target="_blank" rel="noopener">@barradelcolorado</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-facebook"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Facebook</h4>
+                            <!-- REPLACE with actual Facebook page -->
+                            <a href="https://facebook.com/barradelcolorado" target="_blank" rel="noopener">Barra del Colorado Sur</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- How to Get There -->
+            <div class="how-to-get-there animate-on-scroll">
+                <h3 data-es="¿Cómo llegar?" data-en="How to get there?">¿Cómo llegar?</h3>
+                <div class="directions-content">
+                    <div class="directions-text">
+                        <p data-es="Barra del Colorado se encuentra en el Caribe Norte de Costa Rica. El acceso es principalmente por agua desde la comunidad de Puerto Lindo o por aire." data-en="Barra del Colorado is located in Costa Rica's Northern Caribbean. Access is mainly by water from Puerto Lindo community or by air.">
+                            Barra del Colorado se encuentra en el Caribe Norte de Costa Rica. El acceso es principalmente por agua desde la comunidad de Puerto Lindo o por aire.
+                        </p>
+                        <ul>
+                            <li data-es="🚤 En bote desde Puerto Lindo (aproximadamente 1 hora)" data-en="🚤 By boat from Puerto Lindo (approximately 1 hour)">🚤 En bote desde Puerto Lindo (aproximadamente 1 hora)</li>
+                            <li data-es="✈️ Vuelos locales desde San José (Aeropuerto de Barra del Colorado)" data-en="✈️ Local flights from San José (Barra del Colorado Airport)">✈️ Vuelos locales desde San José (Aeropuerto de Barra del Colorado)</li>
+                            <li data-es="🚐 Transporte terrestre hasta Puerto Lindo + bote" data-en="🚐 Ground transport to Puerto Lindo + boat">🚐 Transporte terrestre hasta Puerto Lindo + bote</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Google Maps Embed - REPLACE with actual coordinates/embed code -->
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126875.7598566!2d-83.6!3d10.77!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8fa6d0c1c0a7b7e5%3A0x5c7dc3c2b7e7c8a!2sBarra%20del%20Colorado%2C%20Costa%20Rica!5e0!3m2!1sen!2sus!4v1234567890" 
+                            width="100%" 
+                            height="300" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================ -->
+    <!-- FOOTER -->
+    <!-- ================================ -->
+    <footer class="footer">
+        <div class="footer-wave">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,60 C320,100 640,20 960,60 C1120,80 1280,100 1440,60 L1440,0 L0,0 Z" fill="var(--bg-light)"></path>
+            </svg>
+        </div>
+        
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="images/logo.png" alt="Barra del Colorado Sur" class="footer-logo">
+                    <p data-es="Ecoturismo comunitario en el corazón del Caribe Norte de Costa Rica" data-en="Community ecotourism in the heart of Costa Rica's Northern Caribbean">
+                        Ecoturismo comunitario en el corazón del Caribe Norte de Costa Rica
+                    </p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 data-es="Enlaces rápidos" data-en="Quick links">Enlaces rápidos</h4>
+                    <a href="#sobre-nosotros" data-es="Sobre nosotros" data-en="About us">Sobre nosotros</a>
+                    <a href="#servicios" data-es="Servicios" data-en="Services">Servicios</a>
+                    <a href="#conservacion" data-es="Conservación" data-en="Conservation">Conservación</a>
+                    <a href="#contacto" data-es="Contacto" data-en="Contact">Contacto</a>
+                </div>
+                
+                <div class="footer-social">
+                    <h4 data-es="Síguenos" data-en="Follow us">Síguenos</h4>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/barradelcolorado/" target="_blank" rel="noopener" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://facebook.com/barradelcolorado" target="_blank" rel="noopener" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://wa.me/50688888888" target="_blank" rel="noopener" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>
+                    <span data-es="© 2026 Asociación Ecoturística Barra del Colorado Sur. Todos los derechos reservados." data-en="© 2026 Barra del Colorado Sur Ecotourism Association. All rights reserved.">
+                        © 2026 Asociación Ecoturística Barra del Colorado Sur. Todos los derechos reservados.
+                    </span>
+                </p>
+                <p class="footer-location">
+                    <i class="fas fa-map-marker-alt"></i>
+                    Barra del Colorado Sur, Pococí, Limón, Costa Rica
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
